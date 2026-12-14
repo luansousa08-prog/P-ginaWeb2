@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Um blog sobre tecnologia, criatividade e aprendizado.">
+  <title>Meu Blog Criativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container topo">
+      <a class="logo" href="#" aria-label="Página inicial">Meu<span>Blog</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#postagens">Postagens</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+      <button class='btn-tema' id='btn-tema' type='button' aria-label='Trocar para tema escuro'>🌙 Tema escuro</button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="destaque">
+      <div class="container destaque-conteudo">
+        <p class="etiqueta">BEM-VINDO AO BLOG</p>
+        <h1>Um espaço para aprender, criar e compartilhar.</h1>
+        <p>Ideias, tecnologia e criatividade em um só lugar.</p>
+        <a class="botao" href="#postagens">Explorar postagens</a>
+      </div>
+    </section>
+
+    <section class="container secao-postagens" id="postagens">
+      <div class="titulo-secao">
+        <div>
+          <p class="etiqueta">CONTEÚDO RECENTE</p>
+          <h2>Últimas postagens</h2>
+        </div>
+        <p>Pequenas ideias podem gerar grandes descobertas.</p>
+      </div>
+      <div class="grade-postagens">
+        <article class="cartao">
+          <img src="imagens/tecnologia.svg" alt="Ilustração de um computador com elementos digitais">
+          <div class="cartao-conteudo">
+            <span class="categoria">TECNOLOGIA</span>
+            <h3>Como a tecnologia transforma nosso dia a dia</h3>
+            <p>A tecnologia está presente em tarefas simples e também em grandes mudanças. Conheça algumas formas de usar esse recurso para aprender e criar.</p>
+            <a href="#sobre" class="link-leia">Leia mais →</a>
+          </div>
+        </article>
+        <article class="cartao">
+          <img src="imagens/criatividade.svg" alt="Ilustração de uma lâmpada representando uma ideia criativa">
+          <div class="cartao-conteudo">
+            <span class="categoria">CRIATIVIDADE</span>
+            <h3>Transformando ideias em projetos</h3>
+            <p>Todo projeto começa com uma ideia. Planejar, testar e melhorar são passos importantes para tirar uma criação do papel.</p>
+            <a href="#sobre" class="link-leia">Leia mais →</a>
+          </div>
+        </article>
+        <article class="cartao">
+          <img src="imagens/aprendizado.svg" alt="Ilustração de livros e materiais de estudo">
+          <div class="cartao-conteudo">
+            <span class="categoria">APRENDIZADO</span>
+            <h3>Aprender um pouco todos os dias</h3>
+            <p>Com curiosidade e prática, assuntos que parecem difíceis ficam mais simples. O importante é continuar tentando.</p>
+            <a href="#sobre" class="link-leia">Leia mais →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container sobre-conteudo">
+        <div>
+          <p class="etiqueta">SOBRE O BLOG</p>
+          <h2>Conhecimento fica melhor quando é compartilhado.</h2>
+        </div>
+        <p>Este espaço foi criado como um projeto de aprendizagem de desenvolvimento web. Aqui praticamos estrutura HTML, estilos CSS, organização de arquivos e interatividade com JavaScript.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p>© 2026 Meu Blog Criativo</p>
+      <p>Projeto educacional desenvolvido para praticar HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
